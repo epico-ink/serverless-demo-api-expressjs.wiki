@@ -40,7 +40,6 @@ $ npm install
       ENVIRONMENT=development
       # TABLES
       NOTES_TABLE=dev-notes
-      STRIPE_SECRET_KEY=<your stripe secret key>
       -------------------------------------------------
 
 
@@ -64,3 +63,7 @@ Now you can run test script
 if success all, you can now deploy by running
 
     $ sls deploy  
+
+**NOTES:**  
+If error occurred please make sure you have jre ver. 6.x and up installed  
+and JAVA HOME path is properly set. It's a requirement for dynamodb local   
