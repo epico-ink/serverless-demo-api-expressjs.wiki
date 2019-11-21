@@ -9,3 +9,5 @@
 
 #### BILLING
   - [CREATE](https://github.com/MangaSeed/serverless-demo-api-expressjs/wiki/3.-API-Docs#create-billing)
+
+#### [NOTES](https://github.com/MangaSeed/serverless-demo-api-expressjs/wiki/3.-API-Docs#notes)
